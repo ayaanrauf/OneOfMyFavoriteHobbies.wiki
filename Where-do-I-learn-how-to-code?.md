@@ -1,0 +1,1 @@
+If you want to learn how to code, I would recommend finding a teacher or class so you can learn how to code.
