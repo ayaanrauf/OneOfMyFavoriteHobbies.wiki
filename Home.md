@@ -1,2 +1,2 @@
 Welcome to the OneOfMyFavoriteHobbies wiki!
-I will show you what this is about, other details, and other things in this wiki.
+I will show you what this is about, other details, and other things in this wiki. On the right side, you will see the pages and a search tool to find the page you want to go to in this wiki.
