@@ -1,5 +1,5 @@
 ## Menu Buttons
-The menu buttons include "About", "My Work", "Other Social Media", "Why I do this", and "What I hope to do". You can click on them but not all functionality has been added yet.
+The menu buttons include "About", "My Work", "Other Social Media", "Why I do this", and "What I hope to do".
 ## "iframe"s/Embeds
 There will be multiple embeds ("iframe"s) on this page in a future update, and those can be interacted with accordingly.
 ## anchor Tags/Image Buttons
